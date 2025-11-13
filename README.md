@@ -1,7 +1,4 @@
 
-[#calculadora simples.py](https://github.com/user-attachments/files/23525284/calculadora.simples.py)
-#calculadora simples
-# fonte: https://www.reddit.com/r/learnpython/comments/1k0ettl/creating_a_simple_calculator_with_python/?tl=pt-br
 num1 = float(input("Digite o primeiro número: "))
 num2 = float(input("Digite o segundo número: "))
 
